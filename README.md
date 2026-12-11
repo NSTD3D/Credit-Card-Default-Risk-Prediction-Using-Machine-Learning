@@ -6,8 +6,8 @@ Built for **CSE431 Machine Learning** (Fall 2026), Department of Computer Scienc
 
 | | |
 |---|---|
-| **Live demo** | _add your Vercel link_ |
-| **EDA notebook** | _add your Kaggle notebook link_ |
+| **Live demo** | [vercel_web_demo](https://creditcarddefaultriskpredictionusin-five.vercel.app/) |
+| **EDA notebook** | [credit_card_default_eda (Kaggle)](https://www.kaggle.com/code/nicalsontalukdar/credit-card-default-eda/notebook) |
 | **Dataset** | [Credit Card Default Prediction (Kaggle)](https://www.kaggle.com/datasets/nicalsontalukdar/credit-card-default-prediction) |
 
 ## Results
